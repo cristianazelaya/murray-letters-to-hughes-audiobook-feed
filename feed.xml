@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Murray (Kirwan): Letters to Bishop Hughes (1855)</title>
+  <link>https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/feed.xml</link>
+  <atom:link href="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Nicholas Murray ("Kirwan"), Letters to the Right Rev. John Hughes, Roman Catholic Bishop of New York (New York: Harper &amp; Brothers, 1855). Complete audiobook, one letter per episode, read by Ryan (synthetic voice) for Recovered Pages. Public domain text. Private feed.</description>
+  <language>en-gb</language>
+  <copyright>Public domain text (1855)</copyright>
+  <lastBuildDate>Thu, 17 Dec 2026 16:31:06 +0000</lastBuildDate>
+  <itunes:author>Nicholas Murray (Kirwan)</itunes:author>
+  <itunes:summary>Nicholas Murray ("Kirwan"), Letters to the Right Rev. John Hughes, Roman Catholic Bishop of New York (New York: Harper &amp; Brothers, 1855). Complete audiobook, one letter per episode, read by Ryan (synthetic voice) for Recovered Pages. Public domain text. Private feed.</itunes:summary>
+  <itunes:type>serial</itunes:type>
+  <itunes:image href="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/cover-2400.jpg"/>
+  <image><url>https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/cover-2400.jpg</url><title>Murray (Kirwan): Letters to Bishop Hughes (1855)</title><link>https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/feed.xml</link></image>
+  <itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>yes</itunes:block>
+  <item>
+    <title>00. Title and Dedication</title>
+    <description>Title and Dedication</description>
+    <itunes:summary>Title and Dedication</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/00-title.mp3" length="613464" type="audio/mpeg"/>
+    <guid isPermaLink="false">a010b1d9-6f3f-5792-b758-663aeb49f9c6</guid>
+    <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:00:58</itunes:duration>
+    <itunes:episode>0</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>01. Preface to Harper's Edition</title>
+    <description>Preface to Harper's Edition</description>
+    <itunes:summary>Preface to Harper's Edition</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/01-preface.mp3" length="1450399" type="audio/mpeg"/>
+    <guid isPermaLink="false">a4b5eff1-5f70-53b2-8e1d-c1c1f43f7acc</guid>
+    <pubDate>Thu, 17 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:02:43</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>02. Introductory Note to the First Series</title>
+    <description>Introductory Note to the First Series</description>
+    <itunes:summary>Introductory Note to the First Series</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/02-first-series-introductory-note.mp3" length="1093673" type="audio/mpeg"/>
+    <guid isPermaLink="false">28119d32-a2da-570f-913f-7e728e82b4c8</guid>
+    <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:01:58</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>03. Letter Introductory: Romanism Not the Religion for America</title>
+    <description>Letter Introductory: Romanism Not the Religion for America</description>
+    <itunes:summary>Letter Introductory: Romanism Not the Religion for America</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/03-letter-introductory.mp3" length="18295166" type="audio/mpeg"/>
+    <guid isPermaLink="false">c5d86d9a-d5f5-5224-9472-5046251c1001</guid>
+    <pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:37:48</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>04. First Series, Letter I: Introduction</title>
+    <description>First Series, Letter I: Introduction</description>
+    <itunes:summary>First Series, Letter I: Introduction</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/04-first-series-letter-01.mp3" length="3674344" type="audio/mpeg"/>
+    <guid isPermaLink="false">0cf49073-9bf8-548e-96cb-39cd2dac064c</guid>
+    <pubDate>Thu, 17 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:07:21</itunes:duration>
+    <itunes:episode>4</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>05. First Series, Letter II: Causes of early Misgivings; Priestly Miracles; Purgatory; Praying to Saints</title>
+    <description>First Series, Letter II: Causes of early Misgivings; Priestly Miracles; Purgatory; Praying to Saints</description>
+    <itunes:summary>First Series, Letter II: Causes of early Misgivings; Priestly Miracles; Purgatory; Praying to Saints</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/05-first-series-letter-02.mp3" length="5227112" type="audio/mpeg"/>
+    <guid isPermaLink="false">9db809a8-9fc3-5996-884f-ca34118b966b</guid>
+    <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:10:35</itunes:duration>
+    <itunes:episode>5</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>06. First Series, Letter III: Causes of early Misgivings continued; Confession; Holy Wells; Prohibiting the Bible; An…</title>
+    <description>First Series, Letter III: Causes of early Misgivings continued; Confession; Holy Wells; Prohibiting the Bible; An Incident</description>
+    <itunes:summary>First Series, Letter III: Causes of early Misgivings continued; Confession; Holy Wells; Prohibiting the Bible; An Incident</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/06-first-series-letter-03.mp3" length="9289086" type="audio/mpeg"/>
+    <guid isPermaLink="false">4be4988f-749e-5a87-87d1-b04617b64aa5</guid>
+    <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:19:03</itunes:duration>
+    <itunes:episode>6</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>07. First Series, Letter IV: Transition from Popery to Infidelity; Inquiry awakened; Abstinence from Meats; The Mass;…</title>
+    <description>First Series, Letter IV: Transition from Popery to Infidelity; Inquiry awakened; Abstinence from Meats; The Mass; Confession; Transubstantiation; Religion vanishes</description>
+    <itunes:summary>First Series, Letter IV: Transition from Popery to Infidelity; Inquiry awakened; Abstinence from Meats; The Mass; Confession; Transubstantiation; Religion vanishes</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/07-first-series-letter-04.mp3" length="5671463" type="audio/mpeg"/>
+    <guid isPermaLink="false">cd5414e8-299f-5ee5-93e9-73aebd4ef433</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:11:30</itunes:duration>
+    <itunes:episode>7</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>08. First Series, Letter V: Popery makes the Masses superstitious, the intelligent Infidels; Who go to Confession?;…</title>
+    <description>First Series, Letter V: Popery makes the Masses superstitious, the intelligent Infidels; Who go to Confession?; Ireland; France; Other countries; Reasons why Popery debases; The Days of Popery numbered</description>
+    <itunes:summary>First Series, Letter V: Popery makes the Masses superstitious, the intelligent Infidels; Who go to Confession?; Ireland; France; Other countries; Reasons why Popery debases; The Days of Popery numbered</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/08-first-series-letter-05.mp3" length="5616781" type="audio/mpeg"/>
+    <guid isPermaLink="false">8020191c-796d-5824-a6c5-643fea9201a9</guid>
+    <pubDate>Thu, 17 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:11:24</itunes:duration>
+    <itunes:episode>8</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>09. First Series, Letter VI: Popery has degraded Ireland; Evidences of its Degradation; Absenteeism; Sub-letting;…</title>
+    <description>First Series, Letter VI: Popery has degraded Ireland; Evidences of its Degradation; Absenteeism; Sub-letting; Tithes; The Priest's cry for Money</description>
+    <itunes:summary>First Series, Letter VI: Popery has degraded Ireland; Evidences of its Degradation; Absenteeism; Sub-letting; Tithes; The Priest's cry for Money</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/09-first-series-letter-06.mp3" length="5556245" type="audio/mpeg"/>
+    <guid isPermaLink="false">1bbe2243-1bb3-5346-beb6-c3872d99ca7d</guid>
+    <pubDate>Thu, 17 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:11:16</itunes:duration>
+    <itunes:episode>9</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>10. First Series, Letter VII: Reasons for not returning to the Papal Church; Prohibition of the Scriptures; The Way and…</title>
+    <description>First Series, Letter VII: Reasons for not returning to the Papal Church; Prohibition of the Scriptures; The Way and Manner of Papal Worship; Ceremonial Law of Popery; Obstructions raised between God and the Soul</description>
+    <itunes:summary>First Series, Letter VII: Reasons for not returning to the Papal Church; Prohibition of the Scriptures; The Way and Manner of Papal Worship; Ceremonial Law of Popery; Obstructions raised between God and the Soul</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/10-first-series-letter-07.mp3" length="6261720" type="audio/mpeg"/>
+    <guid isPermaLink="false">21ea0218-52e5-52bb-9ff0-3dfc8dfd5315</guid>
+    <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:12:44</itunes:duration>
+    <itunes:episode>10</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>11. First Series, Letter VIII: Farther Reasons for not returning to the Papal Church; Celibacy of the Clergy; Auricular…</title>
+    <description>First Series, Letter VIII: Farther Reasons for not returning to the Papal Church; Celibacy of the Clergy; Auricular Confessions; A call on Irish Papists to assert their Rights</description>
+    <itunes:summary>First Series, Letter VIII: Farther Reasons for not returning to the Papal Church; Celibacy of the Clergy; Auricular Confessions; A call on Irish Papists to assert their Rights</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/11-first-series-letter-08.mp3" length="6328116" type="audio/mpeg"/>
+    <guid isPermaLink="false">ae2a55fa-3c60-56f1-9374-06e75f401d11</guid>
+    <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:12:53</itunes:duration>
+    <itunes:episode>11</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>12. First Series, Letter IX: Reasons which prevent me from returning to the Papal Church continued; Purgatory;…</title>
+    <description>First Series, Letter IX: Reasons which prevent me from returning to the Papal Church continued; Purgatory; Transubstantiation</description>
+    <itunes:summary>First Series, Letter IX: Reasons which prevent me from returning to the Papal Church continued; Purgatory; Transubstantiation</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/12-first-series-letter-09.mp3" length="6878722" type="audio/mpeg"/>
+    <guid isPermaLink="false">ff0c6fd6-b0c1-5924-8b03-db101c6941f4</guid>
+    <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:14:01</itunes:duration>
+    <itunes:episode>12</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>13. First Series, Letter X: Is the Church of Rome a Church of Christ?</title>
+    <description>First Series, Letter X: Is the Church of Rome a Church of Christ?</description>
+    <itunes:summary>First Series, Letter X: Is the Church of Rome a Church of Christ?</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/13-first-series-letter-10.mp3" length="7834822" type="audio/mpeg"/>
+    <guid isPermaLink="false">5065b927-c4cf-507f-8ea8-8f5c7da463bc</guid>
+    <pubDate>Thu, 17 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:16:01</itunes:duration>
+    <itunes:episode>13</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>14. First Series, Letter XI: The Effects of Popery on Liberty, Knowledge, Happiness, true Religion</title>
+    <description>First Series, Letter XI: The Effects of Popery on Liberty, Knowledge, Happiness, true Religion</description>
+    <itunes:summary>First Series, Letter XI: The Effects of Popery on Liberty, Knowledge, Happiness, true Religion</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/14-first-series-letter-11.mp3" length="6176931" type="audio/mpeg"/>
+    <guid isPermaLink="false">f0dd6cfd-92d6-5329-96b8-e7fceeec1dca</guid>
+    <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>0:12:34</itunes:duration>
+    <itunes:episode>14</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>15. First Series, Letter XII: Conclusion of the whole matter</title>
+    <description>First Series, Letter XII: Conclusion of the whole matter</description>
+    <itunes:summary>First Series, Letter XII: Conclusion of the whole matter</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/15-first-series-letter-12.mp3" length="5571709" type="audio/mpeg"/>
+    <guid isPermaLink="false">9bf9e9cb-2031-5ff6-91bb-235611d18da6</guid>
+    <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+    <itunes:duration>0:11:18</itunes:duration>
+    <itunes:episode>15</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>16. Introduction to the Second Series</title>
+    <description>Introduction to the Second Series</description>
+    <itunes:summary>Introduction to the Second Series</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/16-second-series-introduction.mp3" length="2450918" type="audio/mpeg"/>
+    <guid isPermaLink="false">663e3270-3a22-5502-8f45-2c1177d4ac7b</guid>
+    <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+    <itunes:duration>0:04:48</itunes:duration>
+    <itunes:episode>16</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>17. Second Series, Letter I: Reasons for this Second Series; Why addressed to Bishop Hughes; Evil days have come upon…</title>
+    <description>Second Series, Letter I: Reasons for this Second Series; Why addressed to Bishop Hughes; Evil days have come upon Popery</description>
+    <itunes:summary>Second Series, Letter I: Reasons for this Second Series; Why addressed to Bishop Hughes; Evil days have come upon Popery</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/17-second-series-letter-01.mp3" length="5141309" type="audio/mpeg"/>
+    <guid isPermaLink="false">dc950d34-61c1-586b-954d-f38697c007c4</guid>
+    <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
+    <itunes:duration>0:10:24</itunes:duration>
+    <itunes:episode>17</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>18. Second Series, Letter II: Extreme Unction; Its Meaning; The way of administering it; James, v., 14, 15; It enriches…</title>
+    <description>Second Series, Letter II: Extreme Unction; Its Meaning; The way of administering it; James, v., 14, 15; It enriches the Church; An Incident</description>
+    <itunes:summary>Second Series, Letter II: Extreme Unction; Its Meaning; The way of administering it; James, v., 14, 15; It enriches the Church; An Incident</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/18-second-series-letter-02.mp3" length="6234768" type="audio/mpeg"/>
+    <guid isPermaLink="false">c65dc951-12fa-51b4-995b-e8da6e17af7d</guid>
+    <pubDate>Thu, 17 Dec 2026 18:00:00 +0000</pubDate>
+    <itunes:duration>0:12:41</itunes:duration>
+    <itunes:episode>18</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>19. Second Series, Letter III: The pretended Sacrament of Penance described; No Scripture Warrant for it; Its…</title>
+    <description>Second Series, Letter III: The pretended Sacrament of Penance described; No Scripture Warrant for it; Its Absurdities; A personal Inquiry</description>
+    <itunes:summary>Second Series, Letter III: The pretended Sacrament of Penance described; No Scripture Warrant for it; Its Absurdities; A personal Inquiry</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/19-second-series-letter-03.mp3" length="7436110" type="audio/mpeg"/>
+    <guid isPermaLink="false">e87f854b-8717-52a5-8b45-fff8ae7a9466</guid>
+    <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+    <itunes:duration>0:15:11</itunes:duration>
+    <itunes:episode>19</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>20. Second Series, Letter IV: Miracles; Milner's Vindication; Many Examples; Legends of the Saints; A Miracle of my own…</title>
+    <description>Second Series, Letter IV: Miracles; Milner's Vindication; Many Examples; Legends of the Saints; A Miracle of my own working; Why so few Miracles since the Reformation</description>
+    <itunes:summary>Second Series, Letter IV: Miracles; Milner's Vindication; Many Examples; Legends of the Saints; A Miracle of my own working; Why so few Miracles since the Reformation</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/20-second-series-letter-04.mp3" length="7053675" type="audio/mpeg"/>
+    <guid isPermaLink="false">6d1fd407-0b51-5997-8fa3-5a9967e8414f</guid>
+    <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
+    <itunes:duration>0:14:23</itunes:duration>
+    <itunes:episode>20</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>21. Second Series, Letter V: Marks of the Papal being the true Church considered; Unity; Sanctity; Catholicity;…</title>
+    <description>Second Series, Letter V: Marks of the Papal being the true Church considered; Unity; Sanctity; Catholicity; Apostolicity; Infallibility</description>
+    <itunes:summary>Second Series, Letter V: Marks of the Papal being the true Church considered; Unity; Sanctity; Catholicity; Apostolicity; Infallibility</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/21-second-series-letter-05.mp3" length="7919948" type="audio/mpeg"/>
+    <guid isPermaLink="false">45585af2-7296-5e7e-a2bf-64f5c5e2143a</guid>
+    <pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+    <itunes:duration>0:16:12</itunes:duration>
+    <itunes:episode>21</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>22. Second Series, Letter VI: Relics; Relics the Parent of Miracles; The Importance of Relics; Specimens of Relics; The…</title>
+    <description>Second Series, Letter VI: Relics; Relics the Parent of Miracles; The Importance of Relics; Specimens of Relics; The Abuses of Relics; Indulgences; To whom and by whom granted; Their fearful Effects</description>
+    <itunes:summary>Second Series, Letter VI: Relics; Relics the Parent of Miracles; The Importance of Relics; Specimens of Relics; The Abuses of Relics; Indulgences; To whom and by whom granted; Their fearful Effects</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/22-second-series-letter-06.mp3" length="7648330" type="audio/mpeg"/>
+    <guid isPermaLink="false">d4ae3f0d-2ad3-58d7-bbee-f2d8ee89f575</guid>
+    <pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+    <itunes:duration>0:15:38</itunes:duration>
+    <itunes:episode>22</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>23. Second Series, Letter VII: Unmeaningness of Romish Doctrines and Ceremonies; Baptism; The Mass; Penance; Extreme…</title>
+    <description>Second Series, Letter VII: Unmeaningness of Romish Doctrines and Ceremonies; Baptism; The Mass; Penance; Extreme Unction; Holy Water; Prayers to the Saints; Withholding the Scriptures</description>
+    <itunes:summary>Second Series, Letter VII: Unmeaningness of Romish Doctrines and Ceremonies; Baptism; The Mass; Penance; Extreme Unction; Holy Water; Prayers to the Saints; Withholding the Scriptures</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/23-second-series-letter-07.mp3" length="7389308" type="audio/mpeg"/>
+    <guid isPermaLink="false">e071946d-b30a-5edf-b7bf-197366c1e485</guid>
+    <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+    <itunes:duration>0:15:05</itunes:duration>
+    <itunes:episode>23</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>24. Second Series, Letter VIII: The Destiny of the Papacy; Its Growth; Its History not yet written; The Reformation;…</title>
+    <description>Second Series, Letter VIII: The Destiny of the Papacy; Its Growth; Its History not yet written; The Reformation; Reasons for the Extinction of Popery: 1. Incapable of Reformation; 2. Its Reformation impossible; 3. Opposed by the Intelligence of the World; 4. By its Piety; 5. The Causes which gave it Origin passing away; 6. Its Extinction ordained; 7. How it is to be done</description>
+    <itunes:summary>Second Series, Letter VIII: The Destiny of the Papacy; Its Growth; Its History not yet written; The Reformation; Reasons for the Extinction of Popery: 1. Incapable of Reformation; 2. Its Reformation impossible; 3. Opposed by the Intelligence of the World; 4. By its Piety; 5. The Causes which gave it Origin passing away; 6. Its Extinction ordained; 7. How it is to be done</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/24-second-series-letter-08.mp3" length="8035962" type="audio/mpeg"/>
+    <guid isPermaLink="false">dcc50ce7-4adf-5ff8-b05b-0c9076fdacb2</guid>
+    <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    <itunes:duration>0:16:26</itunes:duration>
+    <itunes:episode>24</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>25. Second Series, Letter IX: To all, and especially to American, Roman Catholics:</title>
+    <description>Second Series, Letter IX: To all, and especially to American, Roman Catholics:</description>
+    <itunes:summary>Second Series, Letter IX: To all, and especially to American, Roman Catholics:</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/25-second-series-letter-09.mp3" length="7047059" type="audio/mpeg"/>
+    <guid isPermaLink="false">713efc29-fae1-5d03-b021-e3aa9a2bf472</guid>
+    <pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+    <itunes:duration>0:14:22</itunes:duration>
+    <itunes:episode>25</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>26. Second Series, Letter X: Conclusion; The Indian Devotee; Faith in Christ saves; The dying Thief; Peter at the Feast…</title>
+    <description>Second Series, Letter X: Conclusion; The Indian Devotee; Faith in Christ saves; The dying Thief; Peter at the Feast of Pentecost; The Plan of Salvation; The Gospel and Papal Way of Salvation contrasted; A Call upon Irish Roman Catholics</description>
+    <itunes:summary>Second Series, Letter X: Conclusion; The Indian Devotee; Faith in Christ saves; The dying Thief; Peter at the Feast of Pentecost; The Plan of Salvation; The Gospel and Papal Way of Salvation contrasted; A Call upon Irish Roman Catholics</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/26-second-series-letter-10.mp3" length="7757617" type="audio/mpeg"/>
+    <guid isPermaLink="false">c07874c5-037a-51a9-bb39-2d35684fe399</guid>
+    <pubDate>Fri, 18 Dec 2026 02:00:00 +0000</pubDate>
+    <itunes:duration>0:15:51</itunes:duration>
+    <itunes:episode>26</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>27. Third Series, Introductory Note</title>
+    <description>Third Series, Introductory Note</description>
+    <itunes:summary>Third Series, Introductory Note</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/27-third-series-introductory-note.mp3" length="1412964" type="audio/mpeg"/>
+    <guid isPermaLink="false">4cbcba34-5c8d-5815-a4b9-38a378f0e72f</guid>
+    <pubDate>Fri, 18 Dec 2026 03:00:00 +0000</pubDate>
+    <itunes:duration>0:02:38</itunes:duration>
+    <itunes:episode>27</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>28. Third Series, Letter I: Introduction; Free Discussion important; Bishop Hughes commencing answering before reading…</title>
+    <description>Third Series, Letter I: Introduction; Free Discussion important; Bishop Hughes commencing answering before reading Kirwan; Excuse for the Charge of Insincerity; Other Accounts settled; Controversy on Romanism among the People; Object of these Letters</description>
+    <itunes:summary>Third Series, Letter I: Introduction; Free Discussion important; Bishop Hughes commencing answering before reading Kirwan; Excuse for the Charge of Insincerity; Other Accounts settled; Controversy on Romanism among the People; Object of these Letters</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/28-third-series-letter-01.mp3" length="6990207" type="audio/mpeg"/>
+    <guid isPermaLink="false">bfb48869-3031-53a6-86e1-ec222c16e3c7</guid>
+    <pubDate>Fri, 18 Dec 2026 04:00:00 +0000</pubDate>
+    <itunes:duration>0:14:15</itunes:duration>
+    <itunes:episode>28</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>29. Third Series, Letter II: Bishop Hughes's Letters characterized; Coolness of their Statements; Their Argument one…</title>
+    <description>Third Series, Letter II: Bishop Hughes's Letters characterized; Coolness of their Statements; Their Argument one enforcing Despotism; The Principle that the Bible has no Authority but what the Church gives it, and that it must be understood as the Church interprets it, examined</description>
+    <itunes:summary>Third Series, Letter II: Bishop Hughes's Letters characterized; Coolness of their Statements; Their Argument one enforcing Despotism; The Principle that the Bible has no Authority but what the Church gives it, and that it must be understood as the Church interprets it, examined</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/29-third-series-letter-02.mp3" length="6847771" type="audio/mpeg"/>
+    <guid isPermaLink="false">5a45b73b-b891-566a-93c7-709cc5d606b5</guid>
+    <pubDate>Fri, 18 Dec 2026 05:00:00 +0000</pubDate>
+    <itunes:duration>0:13:57</itunes:duration>
+    <itunes:episode>29</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>30. Third Series, Letter III: Examination of Church Interpretation continued</title>
+    <description>Third Series, Letter III: Examination of Church Interpretation continued</description>
+    <itunes:summary>Third Series, Letter III: Examination of Church Interpretation continued</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/30-third-series-letter-03.mp3" length="6290765" type="audio/mpeg"/>
+    <guid isPermaLink="false">cc530a75-6061-5c29-92ab-aab7e3464482</guid>
+    <pubDate>Fri, 18 Dec 2026 06:00:00 +0000</pubDate>
+    <itunes:duration>0:12:48</itunes:duration>
+    <itunes:episode>30</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>31. Third Series, Letter IV: Examination of Church Interpretation continued; Its destructive Consequences; It is a…</title>
+    <description>Third Series, Letter IV: Examination of Church Interpretation continued; Its destructive Consequences; It is a monstrous Assumption</description>
+    <itunes:summary>Third Series, Letter IV: Examination of Church Interpretation continued; Its destructive Consequences; It is a monstrous Assumption</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/31-third-series-letter-04.mp3" length="5948680" type="audio/mpeg"/>
+    <guid isPermaLink="false">e254acfa-4923-5ec0-b437-2686fc245229</guid>
+    <pubDate>Fri, 18 Dec 2026 07:00:00 +0000</pubDate>
+    <itunes:duration>0:12:05</itunes:duration>
+    <itunes:episode>31</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>32. Third Series, Letter V: The Papal Church Theory; A Mistake in selecting Peter for the Tiara; The Prayer of Christ…</title>
+    <description>Third Series, Letter V: The Papal Church Theory; A Mistake in selecting Peter for the Tiara; The Prayer of Christ for Peter realized for him and all his Successors; The question, Was Peter Pope? examined</description>
+    <itunes:summary>Third Series, Letter V: The Papal Church Theory; A Mistake in selecting Peter for the Tiara; The Prayer of Christ for Peter realized for him and all his Successors; The question, Was Peter Pope? examined</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/32-third-series-letter-05.mp3" length="6943504" type="audio/mpeg"/>
+    <guid isPermaLink="false">82758c0d-49c1-53cc-8bbd-e858ae45a7f2</guid>
+    <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
+    <itunes:duration>0:14:09</itunes:duration>
+    <itunes:episode>32</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>33. Third Series, Letter VI: Was Peter Pope?; Examination continued; But two Arguments that can not be answered;…</title>
+    <description>Third Series, Letter VI: Was Peter Pope?; Examination continued; But two Arguments that can not be answered; Tillotson's Opinion</description>
+    <itunes:summary>Third Series, Letter VI: Was Peter Pope?; Examination continued; But two Arguments that can not be answered; Tillotson's Opinion</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/33-third-series-letter-06.mp3" length="7139653" type="audio/mpeg"/>
+    <guid isPermaLink="false">776e4313-db4b-544e-9fc1-149b4e721046</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <itunes:duration>0:14:34</itunes:duration>
+    <itunes:episode>33</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>34. Third Series, Letter VII: Papal Claim to Infallibility examined and refuted</title>
+    <description>Third Series, Letter VII: Papal Claim to Infallibility examined and refuted</description>
+    <itunes:summary>Third Series, Letter VII: Papal Claim to Infallibility examined and refuted</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/34-third-series-letter-07.mp3" length="6746384" type="audio/mpeg"/>
+    <guid isPermaLink="false">84103ffb-ebf2-5e13-a586-18c2d5c8e926</guid>
+    <pubDate>Fri, 18 Dec 2026 10:00:00 +0000</pubDate>
+    <itunes:duration>0:13:45</itunes:duration>
+    <itunes:episode>34</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>35. Third Series, Letter VIII: The Assertion that there are but two Principles, Authority and Reason, for the…</title>
+    <description>Third Series, Letter VIII: The Assertion that there are but two Principles, Authority and Reason, for the determining of the Meaning of Scripture, examined and confuted</description>
+    <itunes:summary>Third Series, Letter VIII: The Assertion that there are but two Principles, Authority and Reason, for the determining of the Meaning of Scripture, examined and confuted</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/35-third-series-letter-08.mp3" length="8302637" type="audio/mpeg"/>
+    <guid isPermaLink="false">597b9b5b-5b89-5ff6-965c-a85dae92387e</guid>
+    <pubDate>Fri, 18 Dec 2026 11:00:00 +0000</pubDate>
+    <itunes:duration>0:16:59</itunes:duration>
+    <itunes:episode>35</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>36. Third Series, Letter IX: The Bishop's six Letters to Kirwan reviewed</title>
+    <description>Third Series, Letter IX: The Bishop's six Letters to Kirwan reviewed</description>
+    <itunes:summary>Third Series, Letter IX: The Bishop's six Letters to Kirwan reviewed</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/36-third-series-letter-09.mp3" length="9865417" type="audio/mpeg"/>
+    <guid isPermaLink="false">b86a0309-4864-5152-959a-ea06012bf494</guid>
+    <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+    <itunes:duration>0:20:15</itunes:duration>
+    <itunes:episode>36</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>37. Third Series, Letter X: An Appeal to all Roman Catholics</title>
+    <description>Third Series, Letter X: An Appeal to all Roman Catholics</description>
+    <itunes:summary>Third Series, Letter X: An Appeal to all Roman Catholics</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/37-third-series-letter-10.mp3" length="7607869" type="audio/mpeg"/>
+    <guid isPermaLink="false">832b213d-e2e2-5e05-ab52-6c5394e23b0d</guid>
+    <pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
+    <itunes:duration>0:15:33</itunes:duration>
+    <itunes:episode>37</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>38. The Decline of Popery and Its Causes</title>
+    <description>The Decline of Popery and Its Causes</description>
+    <itunes:summary>The Decline of Popery and Its Causes</itunes:summary>
+    <enclosure url="https://cristianazelaya.github.io/murray-letters-to-hughes-audiobook-feed/38-decline-of-popery.mp3" length="30624041" type="audio/mpeg"/>
+    <guid isPermaLink="false">3aa671a9-4e3e-56bc-9a6d-7501e3e2f0eb</guid>
+    <pubDate>Fri, 18 Dec 2026 14:00:00 +0000</pubDate>
+    <itunes:duration>1:03:30</itunes:duration>
+    <itunes:episode>38</itunes:episode>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
